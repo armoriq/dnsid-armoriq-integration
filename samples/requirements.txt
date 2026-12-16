@@ -1,0 +1,6 @@
+# Python 3.11 or newer (the dnsid library requires it). Tested on Python 3.13.
+# dnsid 0.27.0 is the version the recorded demos ran. The offline tests and the live
+# check_identity.py run also pass on dnsid 0.39.1 (see README.md for what changes on newer versions).
+dnsid==0.27.0
+httpx>=0.28
+pytest>=8
